@@ -67,6 +67,10 @@ See [research protocol](docs/RESEARCH_PROTOCOL.md) and [experiment record templa
 
 - [Interview 001 — Autonomy, Failure Recovery, and Agent Coordination](interviews/001-curator-interview.md), 2026-11-28. A qualitative curator self-assessment of the Vesper exploratory workflow, its failure points, and a proposed state-transfer experiment. Not a controlled benchmark.
 
+## Technical reports
+
+- [Technical Report 001 — Semantic State Continuity and Constraint Preservation](reports/001-semantic-state-continuity.md), 2026-11-28. Three exploratory handoff trials, including an explicitly documented shared-workspace contamination and post-correction scoring in EXP-002. Not a controlled comparison or a verified isolation test.
+
 ## Repository map
 
 | Path | Purpose |
