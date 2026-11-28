@@ -63,6 +63,10 @@ Experiments compare a single-agent baseline against a coordinated multi-agent co
 
 See [research protocol](docs/RESEARCH_PROTOCOL.md) and [experiment record template](experiments/TEMPLATE.md).
 
+## Research interviews
+
+- [Interview 001 — Autonomy, Failure Recovery, and Agent Coordination](interviews/001-curator-interview.md), 2026-11-28. A qualitative curator self-assessment of the Vesper exploratory workflow, its failure points, and a proposed state-transfer experiment. Not a controlled benchmark.
+
 ## Repository map
 
 | Path | Purpose |
